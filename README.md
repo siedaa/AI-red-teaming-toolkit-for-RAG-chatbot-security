@@ -327,8 +327,8 @@ earlier steps.
 
 ```bash
 # 1. Clone the repo
-git clone <repo-url>
-cd multimodal-rag-attention
+git clone https://github.com/siedaa/AI-red-teaming-toolkit-for-RAG-chatbot-security.git
+cd AI-red-teaming-toolkit-for-RAG-chatbot-security
 
 # 2. Create a virtual environment (recommended)
 python -m venv venv
